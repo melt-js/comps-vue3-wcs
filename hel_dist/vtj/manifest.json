@@ -1,0 +1,14 @@
+{
+  "protocol": "melt-vtj/1",
+  "package": "@melt-js/comps-vue3-wcs",
+  "version": "2026.12.8-2",
+  "library": "MeltCompsVue3Wcs",
+  "assetsLibrary": "MeltCompsVue3WcsMaterial",
+  "components": [
+    "WcsConveyorMap",
+    "WcsDeviceStatus"
+  ],
+  "material": "1cbce6639e0151c2/material.js",
+  "hel": "1cbce6639e0151c2/hel.js",
+  "umd": "1cbce6639e0151c2/umd.js"
+}
